@@ -86,7 +86,7 @@ def compress(input_file: str, output_file: str, using_crf: bool = True, scale: s
 
     if using_crf:
         ffmpeg_cmd.append("-crf")
-        ffmpeg_cmd.append("23")
+        ffmpeg_cmd.append("30")
 
     if scale != "":
         ffmpeg_cmd.append("-vf")
