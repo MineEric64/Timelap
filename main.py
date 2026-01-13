@@ -144,6 +144,7 @@ def main():
                 using_crf = False
             
             compress(input_file, output_file, using_crf, resolution)
+            input("")
 
         elif option == 3:
             return
