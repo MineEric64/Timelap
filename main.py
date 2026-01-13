@@ -101,7 +101,8 @@ def compress(input_file: str, output_file: str, using_crf: bool = True, scale: s
 
 def main():
     while True:
-        print("Timelap v26.1.14\n") # Initial: v26.1.14
+        print("Timelap v26.1.14") # Initial: v26.1.14
+        print("*Tip: Before start, Please make sure insert ffmpeg files in this working directory, or specify the directory which FFmpeg exists in 'environments.py'.\n")
         print("====================")
         print("1. Time Lapse")
         print("2. Compress")
